@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RPL5Shop - produk karya kolaborasi TITL, DKV, dan TKR.">
+  <title>RPL5Shop — Belanja Produk Kreatif</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#beranda"><span class="brand-mark">R5</span><span>RPL5<span class="brand-accent">Shop</span><small> KARYA KREATIF LINTAS JURUSAN</small></span></a>
+<nav><a href="#beranda">Beranda</a><a href="#produk">Produk</a><a href="#tentang">Tentang</a></nav>
+<button class="cart-button" id="openCart" aria-label="Buka keranjang">Keranjang <span id="cartCount">0</span></button></header>
+<main>
+<section class="hero" id="beranda"><div class="hero-copy"><span class="eyebrow">KOLABORASI • KREATIVITAS • INOVASI</span><h1>Karya terbaik,<br><em>dalam satu tempat.</em></h1><p>Temukan produk pilihan hasil kolaborasi siswa TITL, DKV, dan TKR di RPL5Shop.</p><a class="primary-button" href="#produk">Jelajahi Produk <span>↗</span></a><div class="hero-note"><span class="dot"></span> Mendukung karya dan kreativitas siswa</div></div><div class="hero-art"><div class="art-circle"></div><div class="hero-card"><img src="assets/images/mesin-pencacah-rumput.jpg" alt="Mesin pencacah rumput"><span>PRODUK UNGGULAN</span><strong>Mesin Pencacah Rumput</strong></div><div class="floating-tag">RPL5<br><b>SHOP</b></div></div></section>
+<section class="benefits"><div><b>03</b><span>Kategori produk</span></div><div><b>01</b><span>Platform kolaborasi</span></div><div><b>100%</b><span>Karya kreatif siswa</span></div></section>
+<section class="products-section" id="produk"><div class="section-heading"><div><span class="eyebrow">KOLEKSI KAMI</span><h2>Produk pilihan</h2><p>Produk hasil karya dari tiga kompetensi keahlian.</p></div><div class="filters"><input id="searchInput" type="search" placeholder="Cari produk..."><select id="categoryFilter"><option value="all">Semua jurusan</option><option value="TITL">TITL</option><option value="DKV">DKV</option><option value="TKR">TKR</option></select></div></div>
+<div class="product-grid" id="productGrid"></div><p class="empty-state" id="emptyState" hidden>Produk tidak ditemukan.</p></section>
+<section class="about" id="tentang"><div><span class="eyebrow">TENTANG RPL5SHOP</span><h2>Satu ruang untuk<br><em>ide yang jadi karya.</em></h2></div><p>RPL5Shop merupakan website katalog dan simulasi pemesanan produk yang menggabungkan kreativitas lintas jurusan. Mesin pencacah rumput dari TITL, kaos sablon dari DKV, dan hiasan dinding besi dari TKR ditampilkan dalam satu platform digital.</p></section>
+</main>
+<footer><a class="brand" href="#beranda"><span class="brand-mark">R5</span><span>RPL5<span class="brand-accent">Shop</span></span></a><span>© <span id="year"></span> RPL5Shop. Karya Kreatif Lintas Jurusan.</span></footer>
+<div class="overlay" id="cartOverlay" hidden><aside class="drawer"><div class="drawer-head"><div><span class="eyebrow">PESANAN ANDA</span><h2>Keranjang</h2></div><button class="icon-button" id="closeCart" aria-label="Tutup">✕</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-line"><span>Total</span><strong id="cartTotal">Rp0</strong></div><button class="primary-button full" id="checkoutButton">Lanjutkan checkout ↗</button><p class="fine-print">Simulasi pemesanan — tidak ada pembayaran online.</p></div></aside></div>
+<div class="modal-backdrop" id="checkoutModal" hidden><section class="checkout-modal"><button class="icon-button modal-close" id="closeCheckout">✕</button><span class="eyebrow">SELANGKAH LAGI</span><h2>Data pemesan</h2><form id="checkoutForm"><label>Nama lengkap<input name="name" required placeholder="Nama Anda"></label><label>Nomor WhatsApp<input name="phone" required inputmode="tel" placeholder="08xxxxxxxxxx"></label><label>Alamat pengiriman<textarea name="address" required rows="3" placeholder="Alamat lengkap"></textarea></label><button class="primary-button full" type="submit">Buat pesanan ↗</button></form><p class="fine-print">Pesanan akan dirangkum untuk dikirim melalui WhatsApp.</p></section></div>
+<script src="assets/js/app.js"></script>
+</body></html>
